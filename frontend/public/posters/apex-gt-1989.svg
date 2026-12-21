@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <rect width="600" height="800" fill="#18181B"/>
+  <rect x="28" y="28" width="544" height="744" fill="none" stroke="#FBFAF8" stroke-width="2" opacity="0.22"/>
+  <text x="52" y="78" font-family="Arial, sans-serif" font-weight="700" font-size="16" letter-spacing="4" fill="#FBFAF8" opacity="0.7">DEE:WARS GALLERY // CAR-01</text>
+  <polygon points="80,440 240,320 520,330 480,440" fill="#E42E2D"/><circle cx="185" cy="450" r="46" fill="#18181B" stroke="#FBFAF8" stroke-width="8"/><circle cx="415" cy="450" r="46" fill="#18181B" stroke="#FBFAF8" stroke-width="8"/><line x1="70" y1="260" x2="530" y2="260" stroke="#CDFF65" stroke-width="6"/>
+  <line x1="52" y1="620" x2="548" y2="620" stroke="#FBFAF8" stroke-width="2" opacity="0.35"/>
+  <text x="52" y="685" font-family="Arial Black, sans-serif" font-weight="900" font-size="52" letter-spacing="-1" fill="#FBFAF8">APEX GT</text>
+  <text x="52" y="726" font-family="Arial, sans-serif" font-weight="700" font-size="20" letter-spacing="5" fill="#E42E2D">1989 PADDOCK</text>
+  <text x="548" y="726" text-anchor="end" font-family="Arial, sans-serif" font-weight="700" font-size="14" letter-spacing="2" fill="#FBFAF8" opacity="0.55">300 GSM ARCHIVAL</text>
+</svg>

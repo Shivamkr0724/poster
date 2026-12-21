@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" width="600" height="800">
+  <rect width="600" height="800" fill="#F4EFE6"/>
+  <rect x="28" y="28" width="544" height="744" fill="none" stroke="#171717" stroke-width="2" opacity="0.22"/>
+  <text x="52" y="78" font-family="Arial, sans-serif" font-weight="700" font-size="16" letter-spacing="4" fill="#171717" opacity="0.7">DEE:WARS GALLERY // VNT-01</text>
+  <circle cx="300" cy="310" r="140" fill="#E42E2D"/><rect x="120" y="430" width="360" height="22" fill="#171717"/><polygon points="180,430 300,260 420,430" fill="#171717" opacity="0.92"/>
+  <line x1="52" y1="620" x2="548" y2="620" stroke="#171717" stroke-width="2" opacity="0.35"/>
+  <text x="52" y="685" font-family="Arial Black, sans-serif" font-weight="900" font-size="52" letter-spacing="-1" fill="#171717">KYOTO 74</text>
+  <text x="52" y="726" font-family="Arial, sans-serif" font-weight="700" font-size="20" letter-spacing="5" fill="#E42E2D">RAILWAY LITHO</text>
+  <text x="548" y="726" text-anchor="end" font-family="Arial, sans-serif" font-weight="700" font-size="14" letter-spacing="2" fill="#171717" opacity="0.55">300 GSM ARCHIVAL</text>
+</svg>

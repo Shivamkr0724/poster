@@ -1,0 +1,175 @@
+@import "tailwindcss";
+
+:root {
+  /* Extracted Reference Color System */
+  --color-base-text: #171717;
+  --color-base-highlight: #F7FEE7;
+  --color-base-background: #FBFAF8;
+  --color-base-button: #E42E2D;
+  --color-base-button-text: #171717;
+  --color-price: #171717;
+  --color-sale-price: #E11D48;
+  --color-sale-tag: #E11D48;
+  --color-sale-tag-text: #FFFFFF;
+  --color-rating: #CDFF65;
+  --color-success-text: #4D7C0F;
+  --color-success-background: #F1F4EC;
+  --color-error-text: #BE123C;
+  --color-error-background: #FFF1F2;
+  --color-drawer-text: #171717;
+  --color-drawer-background: #F6F7F4;
+  --color-drawer-button-background: #171717;
+  --color-drawer-button-text: #FFFFFF;
+  --color-dark-surface: #141414;
+
+  /* Spacing & Layout */
+  --page-width: 2000px;
+  --header-height: 84px;
+  --topbar-height: 44px;
+  --rounded-button: 0px;
+  --rounded-input: 0px;
+  --rounded-card: 0px;
+  --animation-short: 0.25s ease;
+  --font-barlow: "Barlow", system-ui, sans-serif;
+  --font-lato: "Lato", system-ui, sans-serif;
+  --font-bayon: "Bayon", system-ui, sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--color-base-background);
+  --color-foreground: var(--color-base-text);
+  --color-accent: var(--color-base-button);
+  --color-sale: var(--color-sale-price);
+  --color-lime: var(--color-rating);
+  --color-drawer: var(--color-drawer-background);
+  --font-heading: var(--font-barlow), sans-serif;
+  --font-body: var(--font-lato), sans-serif;
+  --font-display: var(--font-bayon), sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-base-background);
+  color: var(--color-base-text);
+  font-family: var(--font-lato), system-ui, sans-serif;
+  line-height: 1.35;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-barlow), system-ui, sans-serif;
+  letter-spacing: -0.03em;
+}
+
+.font-display {
+  font-family: var(--font-bayon), system-ui, sans-serif;
+}
+
+/* Container matching reference --page-container */
+.page-container {
+  width: 100%;
+  max-width: 1600px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .page-container {
+    padding-left: 2.25rem;
+    padding-right: 2.25rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .page-container {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+/* Magnetic link text swap animation */
+.magnet-link {
+  position: relative;
+  display: inline-flex;
+  overflow: hidden;
+}
+
+.magnet-link .btn-text,
+.magnet-link .btn-duplicate {
+  display: inline-block;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.magnet-link .btn-duplicate {
+  position: absolute;
+  left: 0;
+  top: 100%;
+}
+
+.magnet-link:hover .btn-text {
+  transform: translateY(-100%);
+}
+
+.magnet-link:hover .btn-duplicate {
+  transform: translateY(-100%);
+}
+
+/* Continuous horizontal marquee */
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee-scroll 26s linear infinite;
+}
+
+.marquee-track.paused {
+  animation-play-state: paused;
+}
+
+/* Diagonal strikethrough for sold-out / regular price */
+.strike-diagonal {
+  position: relative;
+  display: inline-block;
+}
+
+.strike-diagonal::after {
+  content: "";
+  position: absolute;
+  left: -2px;
+  right: -2px;
+  top: 50%;
+  height: 1.5px;
+  background-color: #E11D48;
+  transform: rotate(-8deg);
+  pointer-events: none;
+}
+
+/* Custom scrollbar for drawers */
+.drawer-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.drawer-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.drawer-scroll::-webkit-scrollbar-thumb {
+  background: rgba(23, 23, 23, 0.2);
+}
